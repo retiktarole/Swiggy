@@ -1,0 +1,7 @@
+{
+  "name": "Swiggy MCP Assistant",
+  "description": "An AI-powered Swiggy assistant dashboard that demonstrates a Model Context Protocol (MCP) server integration for searching restaurants, viewing menus, and managing food orders.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
